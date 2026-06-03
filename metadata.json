@@ -1,0 +1,6 @@
+{
+  "name": "AI-Assisted Self-Management Program",
+  "description": "A comprehensive wellness and self-management application combining motion activity tracking, routines, goal tracking, secure journaling, rule-based explainable AI, and streak records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

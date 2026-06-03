@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "user_id": "user_srv_gt4ke2s5q",
+      "username": "angelkadundo",
+      "email": "angelkadundo@gmail.com",
+      "password_hash": "angel0",
+      "created_at": "2026-06-03T17:07:56.614Z",
+      "token": "token_srv_437nj7d72iz"
+    }
+  ],
+  "user_data": {
+    "user_srv_gt4ke2s5q": {
+      "lastUpdated": 1780507227305,
+      "activity_logs": [
+        {
+          "activity_id": "act_c5c51aca-75c4-45db-bbc9-4183108ed81f",
+          "user_id": "user_srv_gt4ke2s5q",
+          "steps": 2,
+          "movement_duration": 18,
+          "date": "2026-06-03",
+          "accel_peaks": 6,
+          "gyro_variance": 2
+        }
+      ],
+      "routines": [
+        {
+          "routine_id": "rout_s1",
+          "user_id": "user_srv_gt4ke2s5q",
+          "title": "Keep hydrated: 3L water",
+          "status": "pending",
+          "category": "hydration",
+          "last_updated": "2026-06-03T17:07:56.614Z"
+        },
+        {
+          "routine_id": "rout_s2",
+          "user_id": "user_srv_gt4ke2s5q",
+          "title": "Morning 20 Minute Stretch & Jog",
+          "status": "pending",
+          "category": "exercise",
+          "last_updated": "2026-06-03T17:07:56.614Z"
+        },
+        {
+          "routine_id": "rout_s3",
+          "user_id": "user_srv_gt4ke2s5q",
+          "title": "Read a book for 15 minutes",
+          "status": "pending",
+          "category": "reading",
+          "last_updated": "2026-06-03T17:07:56.614Z"
+        }
+      ],
+      "routine_history": [],
+      "goals": [],
+      "journal_entries": [],
+      "ai_feedback": [],
+      "rewards": []
+    }
+  }
+}
